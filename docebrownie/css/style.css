@@ -167,7 +167,7 @@ em.script, .script {
   overflow: hidden;
 }
 .hero__vine { position: absolute; pointer-events: none; opacity: .4; }
-.hero__vine--l { left: -110px; top: 60px; height: 92%; width: auto; transform: rotate(-6deg); }
+.hero__vine--l { left: -70px; top: 60px; height: 92%; width: auto; transform: rotate(-6deg); }
 .hero__inner { width: min(1240px, 100% - 40px); margin-inline: auto; display: grid; grid-template-columns: 1.02fr 1fr; gap: clamp(30px, 5vw, 80px); align-items: center; position: relative; z-index: 2; }
 .hero h1 { margin-bottom: .45em; }
 .hero h1 em.script { font-size: 1.25em; display: inline-block; transform: translateY(.06em) rotate(-3deg); padding-right: .1em; }
