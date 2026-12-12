@@ -408,7 +408,7 @@ em.script, .script {
 /* =========================================================
    RODAPÉ
    ========================================================= */
-.footer { background: var(--plum-dark); color: #f1dfe8; padding: 60px 0 30px; position: relative; }
+.footer { background: var(--plum-dark); color: #f1dfe8; padding: 60px 0 96px; position: relative; }
 .footer__grid { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 40px; align-items: center; }
 .footer__logo { width: 210px; aspect-ratio: 1; border-radius: 50%; background: #fff; padding: 8px; box-shadow: 0 0 0 6px rgba(255,255,255,.12), 0 18px 30px rgba(0,0,0,.25); transform: rotate(-6deg); transition: transform .8s var(--ease); }
 .footer__logo:hover { transform: rotate(0) scale(1.03); }
@@ -420,6 +420,9 @@ em.script, .script {
 .footer__link .ico { color: var(--gold-soft); }
 .footer__bottom { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; margin-top: 46px; padding-top: 22px; border-top: 1px solid rgba(255,255,255,.12); font-size: .78rem; color: rgba(241,223,232,.7); }
 .footer__bottom p { margin: 0; }
+.footer__credit a:not(.footer__admin) { color: var(--gold-soft); font-weight: 600; text-decoration: none; }
+.footer__credit a:not(.footer__admin):hover { color: #fff; }
+.footer__credit span { margin: 0 6px; opacity: .5; }
 .footer__admin { color: rgba(241,223,232,.45); text-decoration: none; font-size: .72rem; }
 .footer__admin:hover { color: #fff; }
 
